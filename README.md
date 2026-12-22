@@ -4,7 +4,7 @@
 
 UnrealAgent 是源码形式发布的 UE 编辑器插件：内嵌 Slate 会话面板，通过 ACP 连接外部 Agent，再通过带鉴权的本机 MCP 工具操作编辑器。它不是模型、不是自建 Agent 推理内核，也不是游戏运行时插件。
 
-[MIT 许可证](LICENSE.md) · [架构](Docs/AgentArchitecture.md) · [安装供应链](Docs/SupplyChain.md) · [验证与限制](Docs/FinalAcceptance.md) · [第三方来源](THIRD_PARTY_NOTICES.md)
+[MITNC-1.0 许可](LICENSE.md) · [架构](Docs/AgentArchitecture.md) · [安装供应链](Docs/SupplyChain.md) · [验证与限制](Docs/FinalAcceptance.md) · [第三方来源](THIRD_PARTY_NOTICES.md)
 
 > **Beta / 0.3.0。** 当前开发与验证环境为 Windows x64、UE 5.8 系列。其他 UE 版本、Linux/macOS Editor 尚未验证。源码中的工具目录不等于每个 Action 都经过完整场景验收。
 
@@ -112,7 +112,7 @@ python Scripts/check_host_smoke.py --host Binaries/Win64/WorldDataMCPHost.exe
 
 ## 来源与授权
 
-自有实现采用 MIT。Action 契约中保留了 `db-lyon/ue-mcp` 的 **24 个领域 / 758 个 Action** 兼容基线，加上原项目扩展构成当前 **25 / 770** 目录；这不是 770 项全部原创或全部已实测的声明。
+自有实现采用 [MITNC-1.0](LICENSE.md)。此前版本已授予的许可继续按当时的条款适用。上游兼容数据及衍生部分继续按[第三方声明](THIRD_PARTY_NOTICES.md)所载 MIT 条款适用。Action 契约中保留了 `db-lyon/ue-mcp` 的 **24 个领域 / 758 个 Action** 兼容基线，加上原项目扩展构成当前 **25 / 770** 目录；这不是 770 项全部原创或全部已实测的声明。
 
 外部 ACP 适配器、Codex、Cursor、UE 和运行时依赖分别受其自身许可约束。本仓库不分发引擎源码、模型权重、账户或商业场景资产，也不代表 OpenAI、Epic 或 Cursor 官方产品。
 
