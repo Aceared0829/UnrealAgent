@@ -2,7 +2,7 @@
 
 ## Project-owned code
 
-Project-owned code is distributed under [MIT](LICENSE.md). Existing `Copyright ZhaoZining. All Rights Reserved.` headers identify ownership; the MIT grant applies to that code.
+Project-owned code is distributed under [MITNC-1.0](LICENSE.md). Existing `Copyright ZhaoZining. All Rights Reserved.` headers identify ownership. Earlier versions remain available under the terms under which they were received.
 
 ## ue-mcp compatibility data
 

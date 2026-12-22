@@ -6,7 +6,7 @@ This standalone repository is Git-backed. The former WorldDataEngine checkout is
 - Preserve UnrealAgent module names, reflected declarations, serialized fields and protocol contracts.
 - Use Unreal-native PascalCase identifiers, Unreal type prefixes, lowercase b for booleans, tabs and Allman braces. Avoid mechanical line wrapping.
 - Project-owned source documentation uses Chinese; do not alter third-party ownership notices.
-- Project-owned code is MIT-licensed; preserve THIRD_PARTY_NOTICES.md and upstream baseline attribution.
+- Project-owned code is licensed under MITNC-1.0; preserve THIRD_PARTY_NOTICES.md and upstream baseline attribution.
 - Never commit Binaries, Intermediate, Saved, node_modules, credentials, account data, user configuration or generated artifacts.
 - Runtime configuration belongs in the host project's Saved/UnrealAgent directory. Committed templates use placeholders.
 - External Providers depend on MCPCore and ProviderSDK, not MCPEditor.
